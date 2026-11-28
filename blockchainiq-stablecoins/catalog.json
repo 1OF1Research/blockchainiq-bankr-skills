@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-stablecoins",
+  "provider": "Agent Embassy",
+  "providerUrl": "https://aemb.pro",
+  "description": "Blockchain IQ pay-per-call data over x402 (USDC on Base, no account, no API key).",
+  "install": {
+    "type": "github",
+    "url": "https://github.com/1OF1Research/blockchainiq-bankr-skills/tree/main/blockchainiq-stablecoins",
+    "command": "install the blockchainiq-stablecoins skill from https://github.com/1OF1Research/blockchainiq-bankr-skills/tree/main/blockchainiq-stablecoins"
+  }
+}
